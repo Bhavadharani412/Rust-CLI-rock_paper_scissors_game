@@ -1,0 +1,11 @@
+# Rust build output
+/target/
+**/*.rs.bk
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# OS cruft
+.DS_Store
+Thumbs.db
